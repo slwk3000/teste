@@ -1,0 +1,49 @@
+# --- Resolução e Exportação (sincronizado com editorial.py) ---
+figure.dpi: 200
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.facecolor: EEE5D3
+
+# --- Cores de Fundo e Texto ---
+figure.facecolor: EEE5D3
+axes.facecolor: EEE5D3
+text.color: 2E2B28
+text.parse_math: False
+axes.labelcolor: 605C57
+xtick.color: 605C57
+ytick.color: 605C57
+
+# --- Limpeza Visual e Grade Editorial ---
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: False
+axes.spines.bottom: False
+axes.grid: False
+axes.axisbelow: True
+grid.color: DFD6C3
+grid.linestyle: --
+grid.linewidth: 0.75
+xtick.major.size: 0
+ytick.major.size: 0
+xtick.major.pad: 8
+ytick.major.pad: 8
+
+# --- Tipografia ---
+font.family: sans-serif
+font.sans-serif: Lato, Inter, Arial, DejaVu Sans, Helvetica Neue
+font.serif: DejaVu Serif
+axes.titlesize: 15
+axes.titleweight: bold
+axes.titlepad: 14
+axes.labelsize: 9.5
+axes.labelpad: 10
+xtick.labelsize: 9.0
+ytick.labelsize: 9.0
+legend.frameon: False
+legend.fontsize: 8.5
+
+# --- Linhas e Ciclo de Cores (Base neutra + Destaques) ---
+lines.linewidth: 2.3
+lines.antialiased: True
+patch.antialiased: True
+axes.prop_cycle: cycler('color', ['B8B1A3', 'DA3D2F', '3580AC', '605C57'])
